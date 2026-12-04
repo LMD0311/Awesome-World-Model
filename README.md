@@ -527,6 +527,7 @@ Autonomous Driving.  **`ICCV 25`** [[Paper](https://arxiv.org/abs/2505.19239)] [
 - **ReJEPA**: Bounded Predictive Regulation for Latent World Models. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.31910)]
 - **ClothCast**: Generative Cloth World Modeling under Partial Observability. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.29369)]
 - **Zeta0**: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.29277)] [[Code](https://github.com/chenyizhi123/Zeta0)] [[Project](https://chenyizhi123.github.io/zeta0-project/)]
+- **Look Back**: Reinforcement Learning with Counterfactual World Models. **`arXiv 26.11`** [[Paper](https://arxiv.org/abs/2611.29259)] [[Code](https://github.com/ToghrulAbbasov19/look-back)]
 - **Plan4D**: Generative Plannable 4D Worlds. **`NeurIPS 26`** [[Paper](https://arxiv.org/abs/2611.26516)] [[Project](https://fogradio.github.io/plan4d-project/)] [[Conference](https://neurips.cc/virtual/2026/loc/paris/poster/150639)]
 - **MoRE**: Mixture-of-Experts for Multi-Physics Robotic World Models. **`CoRL 26 Spotlight`** [[Paper](https://arxiv.org/abs/2611.25336)] [[Code](https://github.com/AlwaySleepy/MoRE-WM)] [[Project](https://alwaysleepy.github.io/MoRE-WM-site/)] [[Dataset](https://huggingface.co/datasets/MoRE-WM/MoRE-Data)] [[Model](https://huggingface.co/MoRE-WM/MoRE-Model)]
 - **DRILL**: Training World Models to Improve Policies, Not Predict Pixels. **`NeurIPS 26`** [[Paper](https://arxiv.org/abs/2610.30814)]
