@@ -704,7 +704,7 @@ Autonomous Driving.  **`ICCV 25`** [[Paper](https://arxiv.org/abs/2505.19239)] [
 - **DexWAM**: Learning General Dexterous World Action Model from Egocentric Human Data. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.09718)] [[Project](https://zhaorw02.github.io/DexWAM/)]
 - **TouchWAM**: Unification Unlocks Scale for Tactile Dexterous World Action Models. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.09653)]
 - **Worlds at Anchor**: Consistent Multi-Agent World Generation with 3D Anchors. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.09618)] [[Project](https://kowoonho.github.io/Worlds-at-Anchor/)] [[Code](https://github.com/kowoonho/Worlds-at-Anchor)]
-- **JEV-WAM**: In-Context Learning from Human Ego Demonstrations. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.09104)]
+- **JEV-WAM**: In-Context Learning from Human Ego Demonstrations. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.09104)] [[Project](https://primorlee.github.io/JEV-WAM/)] [[Code](https://github.com/primorLee/JEV-WAM)]
 - **PanoPact**: Grounding Video World Models with Panoramic Memory. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.08809)] [[Project](https://panopact.github.io/)]
 - **TeamEgoWAM**: A Joint World-Action Model for Egocentric Teams. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.08637)]
 - **RAPID-WAM**: Rethinking the World-Action Interface for Compact Action Decoding. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.08628)]
