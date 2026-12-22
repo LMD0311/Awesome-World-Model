@@ -1271,6 +1271,7 @@ Autonomous Driving.  **`ICCV 25`** [[Paper](https://arxiv.org/abs/2505.19239)] [
 - **Cosmos 3**: Omnimodal World Models for Physical AI. **`arXiv 26.6`** [[Paper](https://arxiv.org/abs/2606.02800)]
 - **RoboDream**: Compositional World Models for Scalable Robot Data Synthesis. **`arXiv 26.6`** [[Paper](https://arxiv.org/abs/2606.02577)]
 - **RoboTrustBench**: Benchmarking the Trustworthiness of Video World Models for Robotic Manipulation. **`arXiv 26.6`** [[Paper](https://arxiv.org/abs/2606.01600)]
+- [**ZWM**] Zero-shot World Models Are Developmentally Efficient Learners. **`arXiv 26.4`** [[Paper](https://arxiv.org/abs/2604.10333)] [[Code](https://github.com/awwkl/ZWM)]
 - [**Helios**] Real Real-Time Long Video Generation Model. **`arXiv 26.3`** [[Paper](https://arxiv.org/abs/2603.04379)] [[Code](https://github.com/PKU-YuanGroup/Helios)] [[Project](https://pku-yuangroup.github.io/Helios-Page/)]
 - **ABot-PhysWorld**: Interactive World Foundation Model for Robotic Manipulation with Physics Alignment. **`arXiv 26.3`** [[Paper](https://arxiv.org/abs/2603.23376)]
 - Inference Time Policy Optimization for Offline RL with Differentiable World Models. **`arXiv 26.3`** [[Paper](https://arxiv.org/abs/2603.22430)]
