@@ -4,7 +4,10 @@
 
 This repo is used for recording, tracking, and benchmarking several recent World Models (for Autonomous Driving or Robotic) methods, as a supplement to our [**survey**](https://arxiv.org/abs/2502.10498).
 
-If you find some ignored papers, **feel free to [*create pull requests*](https://github.com/LMD0311/Awesome-World-Model/blob/main/ContributionGuidelines.md), or [*open issues*](https://github.com/LMD0311/Awesome-World-Model/issues/new)**. Contributions in any form to make this list more comprehensive are welcome. 📣📣📣
+> [!NOTE]
+> World models have become a building block across autonomous driving, robotics, embodied AI, and interactive simulation. Predicting future observations or latent states is a common training signal for learning representations and policies, while simulated rollouts support planning and evaluation. **Code as the World** is also gaining traction: executable programs represent environments that can be simulated, inspected, and edited.
+>
+> As the literature grows rapidly, we'll focus on the **autonomous driving** section and rely primarily on automation to keep it up to date. The broader world model list will remain open to community contributions. Whether you'd like to suggest a paper, correct an entry, or improve the automation, feel free to [open an issue](https://github.com/LMD0311/Awesome-World-Model/issues/new) or [submit a pull request](https://github.com/LMD0311/Awesome-World-Model/compare). See the [contribution guidelines](ContributionGuidelines.md) for the entry format.
 
 If you find this repository useful, please consider  **giving us a star** 🌟 and a [**cite**](https://github.com/LMD0311/Awesome-World-Model#citation).
 
@@ -15,6 +18,13 @@ If you find this repository useful in your research, please kindly consider givi
   title={The Role of World Models in Shaping Autonomous Driving: A Comprehensive Survey}, 
   author={Tu, Sifan and Zhou, Xin and Liang, Dingkang and Jiang, Xingyu and Zhang, Yumeng and Li, Xiaofan and Bai, Xiang},
   journal={Frontiers of Computer Science},
+  year={2026}
+}
+
+@article{zhou2026drivemirror,
+  title={DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language},
+  author={Zhou, Xin and Zhao, Zongchuang and Yang, Zhibo and Li, Zhaohai and Liang, Dingkang and Bai, Xiang},
+  journal={arXiv preprint arXiv:2612.29442},
   year={2026}
 }
 
@@ -136,6 +146,7 @@ If you find this repository useful in your research, please kindly consider givi
 - World Models for Autonomous Driving: An Initial Survey. **`arXiv 24.3`** [[Paper](https://arxiv.org/abs/2403.02622)]
 
 ### 2026
+- **DriveMirror**: Benchmarking Executable Driving Scene Construction from Video and Language. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.29442)] [[Code](https://github.com/H-EmbodVis/DriveMirror)] [[Project](https://h-embodvis.github.io/DriveMirror/)]
 - **SimWAM**: A Simple World Action Model for End-to-End Autonomous Driving. **`ICLR 27`** [[Paper](https://arxiv.org/abs/2608.07468)] [[Code](https://github.com/H-EmbodVis/SimWAM)]
 - [**UniFuture**] UniFuture: A 4D Driving World Model for Future Generation and Perception. **`ICRA 26`** [[Paper](https://arxiv.org/abs/2503.13587)] [[Code](https://github.com/dk-liang/UniFuture)] [[Project](https://dk-liang.github.io/UniFuture/)] [[Proceedings](https://doi.org/10.1109/ICRA57385.2026.11697184)]
 - **HERMES++**: Toward a Unified Driving World Model for 3D Scene Understanding and Generation. **`TPAMI 26`** [[Paper](https://arxiv.org/abs/2604.28196)] [[Code](https://github.com/H-EmbodVis/HERMESV2)] [[Project](https://h-embodvis.github.io/HERMESV2/)] [[Journal](https://doi.org/10.1109/TPAMI.2026.3735606)]
@@ -553,7 +564,7 @@ Autonomous Driving.  **`ICCV 25`** [[Paper](https://arxiv.org/abs/2505.19239)] [
 - Hierarchical Model-Based Imitation Learning for Planning in Autonomous Driving. **`IROS 22`** [[Paper](https://arxiv.org/abs/2210.09539)]
 
 ## Other World Model Paper
-> Due to the large number of relevant papers, we will no longer update the list of related papers (related to general world models and robotics), but we still welcome contributions from the community. If you have a paper you’d like to add, please feel free to submit a pull request.
+> This section remains open to community contributions on general world models, robotics, and embodied AI.
 
 ### 2026
 - [**HyDRA**] Out of Sight but Not Out of Mind: Hybrid Memory for Dynamic Video World Models. **`arXiv 26.3`** [[Paper](https://arxiv.org/abs/2603.25716)] [[Code](https://github.com/H-EmbodVis/HyDRA)] [[Project](https://kj-chen666.github.io/Hybrid-Memory-in-Video-World-Models/)]
