@@ -996,6 +996,7 @@ Autonomous Driving.  **`ICCV 25`** [[Paper](https://arxiv.org/abs/2505.19239)] [
 - **UniWorld**: A Unified World Model for Real-Time Visual World Simulation. **`arXiv 26.10`** [[Paper](https://arxiv.org/abs/2610.32381)]
 - **InfiniteWorld**: Separating Visual Evidence from Familiar Physics. **`arXiv 26.10`** [[Paper](https://arxiv.org/abs/2610.33777)]
 - **PhysEvolve**: Verifier-Grounded Self-Evolution for Physical Reasoning with Executable Worlds. **`arXiv 26.10`** [[Paper](https://arxiv.org/abs/2610.34921)]
+- **Ψ-0.6**: Adaptive Streams of Thought in a Unified Vision-Language World Model. **`arXiv 26.10`** [[Paper](https://arxiv.org/abs/2610.32177)] [[Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html)] [[GitHub](https://github.com/neuroailab/psi-0.6)]
 - **UniWAM**: Unified World-Action Model. **`arXiv 26.10`** [[Paper](https://arxiv.org/abs/2610.02054)]
 - **Sensorimotor Alignment**: A Platonic Proxy for Embodied Policy Success. **`arXiv 26.10`** [[Paper](https://arxiv.org/abs/2610.31670)] [[Code](https://github.com/yunfeixie233/sensorimotor-alignment)] [[Project](https://yunfeixie233.github.io/s2/)]
 - **DiffDreamer**: Coupling World Models with Differentiable Simulation for Agile Quadrotor Control. **`arXiv 26.10`** [[Paper](https://arxiv.org/abs/2610.31617)]
