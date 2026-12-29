@@ -727,6 +727,7 @@ Autonomous Driving.  **`ICCV 25`** [[Paper](https://arxiv.org/abs/2505.19239)] [
 - **GSWAM**: A Unified Gaussian World Action Model for Robotic Manipulation. **`CoRL 26`** [[Paper](https://arxiv.org/abs/2612.01342)] [[Project](https://xyz1206.github.io/GSWAM/)]
 - Imagine, Don't Narrate: The Generative Bottleneck in World Models of Interaction Dynamics. **`NeurIPS 26`** [[Paper](https://arxiv.org/abs/2612.01242)] [[Conference](https://neurips.cc/virtual/2026/loc/sydney/poster/150345)]
 - **GR00T 2**: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation. **`NVIDIA Whitepaper 26.11`** [[Paper](https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf)] [[Project](https://research.nvidia.com/labs/gear/gr00t-2/)]
+- **Gamma-Zero**: A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.44265)] [[Code](https://github.com/Gamma-Robot/Gamma-Zero)] [[Project](https://gamma0-robotics.github.io/)]
 - **WorldShop**: Training-Free Scene Editing for Interactive World Models. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.41455)]
 - WAM Beats VLA on Most Tasks in a Controlled Comparison. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.41454)] [[Code](https://github.com/iPPLab/WAM-vs-VLA)]
 - [**MWMs**] Motion World Models for Robot Control. **`arXiv 26.12`** [[Paper](https://arxiv.org/abs/2612.41448)] [[Project](https://lostxine.github.io/MWMs/)] [[Code](https://github.com/LostXine/MWMs)]
